@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fi">
+
+<head>
+    <!-- Sivun metatiedot ja tyylitiedostojen lataus. -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Bootstrapin tyylit ja JavaScript toiminnot. -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <style>
+        /* Tämä tyyliluokka asettaa korvaavan kuvan korkeuden ja taustavärin. */
+        .fakeimg {
+            height: 200px;
+            background: #aaa;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Taustaväri on muutettu keltaiseksi ja tekstin väri mustaksi. -->
+    <div class="p-5 bg-warning text-dark text-center">
+        <!-- Sivun pääotsikko ja esittelyteksti. -->
+        <h1>Tervetuloa Portugaaliin!</h1>
+        <p>Tutustu Portugalin upeisiin kaupunkeihin, aurinkoisiin rantoihin, historiallisiin nähtävyyksiin ja
+            ainutlaatuiseen kulttuuriin.</p>
+    </div>
+
+    <!-- Päänavigaatio sivujen välillä. -->
+    <nav class="navbar navbar-expand-sm bg-dark navbar-dark">
+        <div class="container-fluid">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html">Etusivu</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="kuvagalleria.html">Kuvagalleria</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="blog.html">Blogi</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="yhteystiedot.html">Yhteystiedot</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Artikkelin sisältö on rajoitettu kuvan kanssa samaan 700 pikselin leveyteen. -->
+    <div class="container mt-5 mb-5 algarve-page">
+
+        <!-- Artikkelin otsikko ja julkaisupäivä. -->
+        <h1>Algarve - aurinkorannikon helmi</h1>
+        <p class="text-muted">15. syyskuuta 2026</p>
+
+        <!-- Artikkelin pääkuva asetetaan vasempaan reunaan ja kaikkiin kuviin sama korkeussääntö. -->
+        <img src="about_image.jpg" alt="Algarven kultainen rantamaisema" class="blog-image">
+
+        <!-- Yleiskuvaus Algarven matkailualueesta. -->
+        <p>
+            Algarve sijaitsee Portugalin eteläosassa ja on yksi maan suosituimmista matkailualueista.
+            Alue tunnetaan pitkistä hiekkarannoistaan, kirkkaasta merivedestään, näyttävistä kallioistaan
+            sekä lähes ympäri vuoden jatkuvasta aurinkoisesta säästä.
+        </p>
+
+        <p>
+            Algarveen matkustaa vuosittain miljoonia matkailijoita eri puolilta maailmaa.
+            Rento tunnelma, turvallinen ympäristö sekä monipuoliset aktiviteetit tekevät alueesta
+            erinomaisen kohteen niin perheille, pariskunnille kuin ystäväporukoillekin.
+        </p>
+
+        <!-- Albufeirasta kertova artikkelikappale ja kuva. -->
+        <img src="albufeira.jpg" alt="Albufeiran värikkäät rakennukset ja rannikko" class="content-image">
+
+        <h2>Albufeira ja vilkas lomatunnelma</h2>
+
+        <p>
+            Albufeira on yksi Algarven tunnetuimmista kaupungeista. Sen vanha kaupunki hurmaa
+            vierailijat valkoisilla rakennuksillaan, kapeilla kujillaan ja viihtyisillä toreillaan.
+            Päivisin matkailijat viettävät aikaa rannalla tai tutustuvat nähtävyyksiin, kun taas
+            iltaisin ravintolat ja kahvilat täyttyvät ihmisistä.
+        </p>
+
+        <p>
+            Albufeirasta löytyy runsaasti majoitusvaihtoehtoja luksushotelleista pieniin
+            perheomisteisiin majataloihin. Kaupunki on myös hyvä tukikohta muuhun Algarveen
+            tutustumista varten.
+        </p>
+
+        <!-- Benagilin meriluolasta kertova artikkelikappale ja kuva. -->
+        <img src="benagil.jpg" alt="Benagilin meriluola ja turkoosi meri" class="content-image">
+
+        <h2>Benagilin meriluola</h2>
+
+        <p>
+            Benagilin meriluola kuuluu Portugalin tunnetuimpiin luonnonnähtävyyksiin.
+            Luola sijaitsee meren äärellä kallioiden keskellä ja sinne pääsee esimerkiksi
+            veneellä tai kajakilla.
+        </p>
+
+        <p>
+            Luolan katossa oleva luonnollinen aukko päästää sisään auringonvaloa, joka valaisee
+            hiekkarannan ja veden ainutlaatuisella tavalla. Se on yksi Algarven suosituimmista
+            kuvauskohteista.
+        </p>
+
+        <!-- Lagosista kertova artikkelikappale ja kuva. -->
+        <img src="lagos.jpg" alt="Lagosin kalliot ja merimaisema" class="content-image">
+
+        <h2>Lagos ja upeat maisemat</h2>
+
+        <p>
+            Lagos on historiallinen rannikkokaupunki, joka tunnetaan erityisesti vaikuttavista
+            kallioistaan ja merimaisemistaan. Kaupungin lähellä sijaitseva Ponta da Piedade tarjoaa
+            yhden Portugalin kauneimmista näköaloista.
+        </p>
+
+        <p>
+            Lagosissa voi vierailla historiallisissa rakennuksissa, tehdä veneretkiä sekä nauttia
+            paikallisista ravintoloista. Kaupunki yhdistää onnistuneesti kulttuurin, luonnon ja
+            rantaelämän.
+        </p>
+
+        <!-- Portugalilaisesta ruuasta kertova artikkelikappale ja kuva. -->
+        <img src="food.jpg" alt="Portugalilaisia ruokia ja paikallisia makuja" class="content-image">
+
+        <h2>Portugalin makuja</h2>
+
+        <p>
+            Algarve tarjoaa myös unohtumattomia makuelämyksiä. Alueen ravintoloissa tarjoillaan
+            tuoreita mereneläviä, grillattua kalaa, mustekalaa sekä muita paikallisia herkkuja.
+        </p>
+
+        <p>
+            Jälkiruoista tunnetuin on pastéis de nata, portugalilainen vaniljaleivos, joka kuuluu
+            lähes jokaisen matkailijan maistelulistalle.
+        </p>
+
+        <h2>Miksi matkustaa Algarveen?</h2>
+
+        <p>
+            Algarve tarjoaa täydellisen yhdistelmän aurinkoa, kauniita rantoja, historiallisia
+            nähtävyyksiä, herkullista ruokaa ja rentoa tunnelmaa. Olitpa kiinnostunut
+            nähtävyyksistä, luonnosta tai rentoutumisesta, Algarve tarjoaa unohtumattomia elämyksiä
+            jokaiselle matkailijalle.
+        </p>
+
+        <!-- Painike vie käyttäjän takaisin etusivulle. -->
+        <a href="index.html" class="btn btn-warning mt-3">
+            ← Takaisin etusivulle
+        </a>
+
+    </div>
+
+    <!-- Sivun alatunniste. -->
+    <footer class="site-footer py-2 bg-dark text-white text-center">
+        <h5 class="mb-1">Blogi Portugalista</h5>
+        <p class="mb-1">Löydä Portugalin kauneimmat kaupungit, rannat ja nähtävyydet.</p>
+        <p class="mb-0">&copy; 2026 Evgenia Pokrovskaya-Barreira</p>
+    </footer>
+
+</body>
+
+</html>

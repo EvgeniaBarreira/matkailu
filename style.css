@@ -1,0 +1,97 @@
+/* Etusivun ja artikkelin pääkuva. */
+.blog-image {
+    width: 100%;
+    max-width: 800px;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    margin: 0 0 1.5rem;
+}
+
+/* Artikkelin sisäkuvat pidetään leveyden ja korkeuden suhteen sopivina. */
+.content-image {
+    width: 100%;
+    max-width: 700px;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+    margin: 1.5rem 0;
+}
+
+.algarve-page .blog-image {
+    max-width: 700px;
+    height: 280px;
+}
+
+.algarve-page {
+    max-width: 700px;
+    width: 100%;
+    /* Poistaa Bootstrapin vaakasuunnat sisennykset, jotta sisältö alkaa vasemmasta reunasta. */
+    padding-left: 0;
+    padding-right: 0;
+    text-align: left;
+}
+
+.algarve-page p {
+    max-width: 700px;
+    width: 100%;
+    /* Tasaa kappaleen tekstit kuvan oikeaan reunaan saakka. */
+    text-align: justify;
+}
+
+.algarve-page .text-muted {
+    text-align: left;
+}
+
+.algarve-page h1,
+.algarve-page h2,
+.algarve-page .blog-image,
+.algarve-page .content-image {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.site-footer {
+    margin-top: 6rem;
+}
+
+.blog-card-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.navbar .nav-link,
+.navbar .nav-link.active {
+    color: #fff;
+}
+
+/* Säilytetään sisältö ja kuvat luettavina pienillä näyttöillä. */
+@media (max-width: 575.98px) {
+    .p-5 {
+        padding: 2rem 1rem !important;
+    }
+
+    .navbar-nav {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .navbar-nav .nav-link {
+        padding-left: 0;
+    }
+
+    .blog-image,
+    .content-image,
+    .algarve-page .blog-image {
+        height: 220px;
+    }
+
+    .blog-card-image {
+        height: 200px;
+    }
+
+    .site-footer {
+        margin-top: 3rem;
+    }
+}

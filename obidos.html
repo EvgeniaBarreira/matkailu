@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fi">
+
+<head>
+    <!-- Sivun metatiedot ja tyylitiedostojen lataus. -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Bootstrapin tyylit ja JavaScript toiminnot. -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <style>
+        /* Tämä tyyliluokka asettaa korvaavan kuvan korkeuden ja taustavärin. */
+        .fakeimg {
+            height: 200px;
+            background: #aaa;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Taustaväri on muutettu keltaiseksi ja tekstin väri mustaksi. -->
+    <div class="p-5 bg-warning text-dark text-center">
+        <!-- Sivun pääotsikko ja esittelyteksti. -->
+        <h1>Tervetuloa Portugaaliin!</h1>
+        <p>Tutustu Portugalin upeisiin kaupunkeihin, aurinkoisiin rantoihin, historiallisiin nähtävyyksiin ja
+            ainutlaatuiseen kulttuuriin.</p>
+    </div>
+
+    <!-- Päänavigaatio sivujen välillä. -->
+    <nav class="navbar navbar-expand-sm bg-dark navbar-dark">
+        <div class="container-fluid">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html">Etusivu</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="kuvagalleria.html">Kuvagalleria</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="blog.html">Blogi</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="yhteystiedot.html">Yhteystiedot</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Artikkelin sisältö on rajoitettu kuvan kanssa samaan 700 pikselin leveyteen. -->
+    <div class="container mt-5 mb-5 algarve-page">
+
+        <!-- Artikkelin otsikko ja julkaisupäivä. -->
+        <h1>Joulun taikaa Óbidosissa</h1>
+        <p class="text-muted">15. joulukuuta 2026</p>
+
+        <!-- Artikkelin pääkuva asetetaan vasempaan reunaan ja kaikkiin kuviin sama korkeussääntö. -->
+        <img src="obidos2.jpg" alt="Óbidosin linna joulukoristeiden ympäröimänä" class="blog-image">
+
+        <!-- Yleiskuvaus Óbidosin joulukohteesta. -->
+        <p>
+            Joulun aikaan Óbidos muuttuu taianomaiseksi joulukyläksi, jossa keskiaikaiset
+            kadut koristellaan valoilla, koristeilla ja jouluisilla somisteilla. Kaupungin
+            tunnelmallisilla kujilla voi nauttia joulumarkkinoista, paikallisista herkuista
+            sekä erilaisista tapahtumista koko perheen iloksi. Historiallinen ympäristö
+            joulun lämpimään tunnelmaan tekee Óbidosista yhden Portugalin viehättävimmistä
+            joulukohteista.
+        </p>
+
+        <p>
+            Vierailijat voivat tutustua joulumarkkinoiden kojuihin, joista löytyy käsitöitä,
+            koristeita ja paikallisia herkkuja. Markkinoilla järjestetään myös musiikki- ja
+            tanssiesityksiä, jotka luovat iloista joulutunnelmaa niin paikallisille asukkaille
+            kuin matkailijoillekin.
+        </p>
+
+        <!-- Kaupungin joulukokoelmasta kertova kappale ja kuva. -->
+        <img src="obidos1.jpg" alt="Óbidosin keskiaikaiset kadut joulutunnelmassa" class="content-image">
+
+        <p>
+            Lapsiperheille Óbidos tarjoaa runsaasti tekemistä. Joulukylässä voi tavata joulupukin,
+            osallistua erilaisiin työpajoihin sekä nauttia huvipuistolaitteista ja muusta viihteestä.
+            Monet tapahtumat on suunniteltu erityisesti perheiden yhteiseksi ajanvietoksi.
+        </p>
+
+        <p>
+            Illan pimetessä kaupungin valaistut kadut ja historialliset rakennukset luovat satumaisen
+            maiseman. Jouluvalot, koristeet ja lämmin tunnelma tekevät vierailusta unohtumattoman
+            kokemuksen. Óbidos onkin erinomainen kohde niille, jotka haluavat kokea joulun ainutlaatuisessa
+            ja historiallisessa ympäristössä.
+        </p>
+
+        <!-- Óbidosin paikallisista makuherkuista kertova kappale ja kuva. -->
+        <img src="ginginja.jpeg" alt="Ginjinha suklaakupissa" class="content-image">
+
+        <h2>Óbidosin maut ja paikalliset herkut</h2>
+
+        <p>
+            Óbidos tunnetaan myös herkullisesta ruoastaan ja perinteisistä portugalilaisista mauistaan.
+            Kaupungin kahviloissa ja ravintoloissa voi maistaa tuoreita mereneläviä, grillattua kalaa
+            sekä paikallisia juustoja. Erityisen kuuluisa herkku on Ginjinha, kirsikkalikööri, jota
+            tarjoillaan usein pienestä suklaakupista. Viehättävissä ravintoloissa voi nauttia aidosta
+            portugalilaisesta ruokakulttuurista samalla kun ihailee kaupungin historiallista tunnelmaa.
+        </p>
+
+        <p>
+            Muita suosittuja portugalilaisia herkkuja ovat bacalhau eli suolattu turska sekä makeat
+            pastel de nata -leivokset. Óbidosissa vierailu tarjoaakin mahdollisuuden tutustua sekä kaupungin
+            historiaan että Portugalin monipuoliseen ruokakulttuuriin.
+        </p>
+
+        <!-- Painike vie käyttäjän takaisin etusivulle. -->
+        <a href="index.html" class="btn btn-warning mt-3">
+            ← Takaisin etusivulle
+        </a>
+
+    </div>
+
+    <!-- Sivun alatunniste. -->
+    <footer class="site-footer py-2 bg-dark text-white text-center">
+        <h5 class="mb-1">Blogi Portugalista</h5>
+        <p class="mb-1">Löydä Portugalin kauneimmat kaupungit, rannat ja nähtävyydet.</p>
+        <p class="mb-0">&copy; 2026 Evgenia Pokrovskaya-Barreira</p>
+    </footer>
+
+</body>
+
+</html>
