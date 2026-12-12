@@ -35,8 +35,7 @@
 .algarve-page p {
     max-width: 700px;
     width: 100%;
-    /* Tasaa kappaleen tekstit kuvan oikeaan reunaan saakka. */
-    text-align: justify;
+    text-align: left;
 }
 
 .algarve-page .text-muted {
@@ -45,6 +44,7 @@
 
 .algarve-page h1,
 .algarve-page h2,
+.algarve-page h3,
 .algarve-page .blog-image,
 .algarve-page .content-image {
     margin-left: 0;
